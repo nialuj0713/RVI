@@ -1,0 +1,7 @@
+julian@gmail.com;Julian Vinas;12345;238.0
+ali@yahoo.com;Aleister Robiso;54321;200
+jumi@outlook.com;Jumi Imperial;67890;300
+harvey@specter.com;Reginald;123;456
+mikeross@fraud.com;Michael Ross;12345;45698
+litt@thehellup.com;Louis Litt;54321;5896
+jessica@myfirm.com;Jessica Pearson;12345;23050.0
